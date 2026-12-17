@@ -16,13 +16,9 @@ A small, one-page personal website for art, music, and reporting-in-progress. It
 
 To change the look, edit the CSS variables near the top of `style.css` (`--paper`, `--ink`, and `--accent` are the page background, text, and highlight colors).
 
-## Publish with GitHub Pages
+## Your website
 
-1. Open this repository's **Settings** tab.
-2. In the left sidebar, choose **Pages**.
-3. Under **Build and deployment**, set the source to **Deploy from a branch**.
-4. Choose the `main` branch and `/ (root)` folder, then choose **Save**.
-5. Wait a few minutes. GitHub will show the live site address on the Pages settings screen. This repository is named for a GitHub Pages user site, so the address should be `https://tonicstructure23.github.io/`.
+GitHub Pages is configured to publish the `main` branch from the repository root. The site address is **https://tonicstructure23.github.io/**. The first publication can take a few minutes; the **Settings → Pages** screen shows its status. New commits to `main` are published automatically.
 
 This repository is public, which means anyone can view both the website and its source files. Never add passwords, private contact information, or other secrets to it.
 
